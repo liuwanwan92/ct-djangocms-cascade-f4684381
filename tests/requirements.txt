@@ -1,0 +1,10 @@
+lxml
+beautifulsoup4
+pluggy
+py
+pytest
+pytest-django
+coverage
+django-reversion
+factory-boy
+pytest-factoryboy
