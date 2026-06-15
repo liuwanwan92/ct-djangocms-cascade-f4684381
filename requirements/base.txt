@@ -1,0 +1,11 @@
+Pillow
+argparse
+requests
+django-admin-sortable2<2
+django-classy-tags
+django-sekizai
+django-entangled
+django-filer
+django-select2
+djangocms-text-ckeditor
+easy-thumbnails[svg]
